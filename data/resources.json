@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-16T14:28:09Z",
-  "totalResources": 683,
+  "generatedAt": "2026-11-23T17:00:09Z",
+  "totalResources": 694,
   "categories": [
     "10_DataSystems",
     "11_Evaluation: Facility Assessments and Chart Review Tools",
@@ -53,16 +53,232 @@
   ],
   "resources": [
     {
-      "id": "1ngtVBc3ke1pvgOgeHnCyqU2b8ShyEJZH",
+      "id": "1UF1NvRGiIhE26zzViJKmrPDIC0gn1PW-",
+      "name": "Healthcare Provider Assessment Results.mp4",
+      "type": "MP4",
+      "mimeType": "video/mp4",
+      "category": "Training",
+      "language": "English",
+      "path": "15_PEN-Plus Technical Sessions/Training/Healthcare Provider Assessment Results",
+      "link": "https://drive.google.com/file/d/1UF1NvRGiIhE26zzViJKmrPDIC0gn1PW-/view?usp=sharing",
+      "size": 202258239,
+      "modifiedTime": "2026-11-23T12:53:20.047Z"
+    },
+    {
+      "id": "10CAYYZ3ptWFsW6LL4qUOWTbzsuS4vAUa",
+      "name": "ASSESSMENT IN EPILEPSY_SHORT QUESTIONS_NCDIPN_2026.docx",
+      "type": "DOCX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "category": "Neurology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/9. Epilepsy Didactic and Protocols/Assessment on Epilepsy_2026",
+      "link": "https://drive.google.com/file/d/10CAYYZ3ptWFsW6LL4qUOWTbzsuS4vAUa/view?usp=sharing",
+      "size": 38586,
+      "modifiedTime": "2026-11-23T12:45:02.592Z"
+    },
+    {
+      "id": "1aIKdsqf4d5QY7cPvgy1glIS6QoiEZr1r",
+      "name": "ASSESSMENT IN EPILEPSY_MCQ_NCDIPN_2026.docx",
+      "type": "DOCX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "category": "Neurology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/9. Epilepsy Didactic and Protocols/Assessment on Epilepsy_2026",
+      "link": "https://drive.google.com/file/d/1aIKdsqf4d5QY7cPvgy1glIS6QoiEZr1r/view?usp=sharing",
+      "size": 42504,
+      "modifiedTime": "2026-11-23T12:37:25.409Z"
+    },
+    {
+      "id": "1KpxJnQGr2CFfwPbqEY4y5u6fxBRtZI0z",
+      "name": "Module 5 - Psychosocial & Spiritual Care_2025.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Oncology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/5. Palliative Care Didactic and Protocols/New Palliative Care Materials_NCDIPN_2026",
+      "link": "https://drive.google.com/file/d/1KpxJnQGr2CFfwPbqEY4y5u6fxBRtZI0z/view?usp=sharing",
+      "size": 3091870,
+      "modifiedTime": "2026-11-23T12:18:39.597Z"
+    },
+    {
+      "id": "17XVplNwzAl_2NA08kg-80P-tqF1uKlvd",
+      "name": "Module 4 - Common Physical Symptoms Management_2025.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Oncology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/5. Palliative Care Didactic and Protocols/New Palliative Care Materials_NCDIPN_2026",
+      "link": "https://drive.google.com/file/d/17XVplNwzAl_2NA08kg-80P-tqF1uKlvd/view?usp=sharing",
+      "size": 2978738,
+      "modifiedTime": "2026-11-23T12:18:37.839Z"
+    },
+    {
+      "id": "1aXsPMWmGaqpzehMD3PzwWZIISjuBOAPO",
+      "name": "Module 3 - Pain Management_2026.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Oncology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/5. Palliative Care Didactic and Protocols/New Palliative Care Materials_NCDIPN_2026",
+      "link": "https://drive.google.com/file/d/1aXsPMWmGaqpzehMD3PzwWZIISjuBOAPO/view?usp=sharing",
+      "size": 4266653,
+      "modifiedTime": "2026-11-23T12:18:35.552Z"
+    },
+    {
+      "id": "1_8HDLJMBlFC4itNigtTC24O7EtV--77s",
+      "name": "Module 2 - Communication & Breaking bad news_2025.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Oncology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/5. Palliative Care Didactic and Protocols/New Palliative Care Materials_NCDIPN_2026",
+      "link": "https://drive.google.com/file/d/1_8HDLJMBlFC4itNigtTC24O7EtV--77s/view?usp=sharing",
+      "size": 2940592,
+      "modifiedTime": "2026-11-23T12:18:29.851Z"
+    },
+    {
+      "id": "1tuYXRkSDZ5vj2y4zdEZ0q1-6YlDOYE02",
+      "name": "Module 1 - Introduction to Palliative Care_2025.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Oncology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/5. Palliative Care Didactic and Protocols/New Palliative Care Materials_NCDIPN_2026",
+      "link": "https://drive.google.com/file/d/1tuYXRkSDZ5vj2y4zdEZ0q1-6YlDOYE02/view?usp=sharing",
+      "size": 2205069,
+      "modifiedTime": "2026-11-23T12:18:24.687Z"
+    },
+    {
+      "id": "1K97Gjsmh1fIPTUrEH_1eeKdkvH0y-ZQr",
+      "name": "3.Glucose monitoring and insulin adjustment_NCDIPN_2023.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Endocrinology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
+      "link": "https://drive.google.com/file/d/1K97Gjsmh1fIPTUrEH_1eeKdkvH0y-ZQr/view?usp=sharing",
+      "size": 17865690,
+      "modifiedTime": "2026-11-20T12:32:52.657Z"
+    },
+    {
+      "id": "1RQyln3QSPDeOvb4qOZOefgwyBGJQcdXz",
+      "name": "Cases in CKD & nephrotic syndrome NCDIPN_2026.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Nephrology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/6. Renal Didactic and Protocols/Clinical Cases_NCDIPN_2026",
+      "link": "https://drive.google.com/file/d/1RQyln3QSPDeOvb4qOZOefgwyBGJQcdXz/view?usp=sharing",
+      "size": 1626206,
+      "modifiedTime": "2026-11-19T16:49:11.915Z"
+    },
+    {
+      "id": "1fnvzqzhIwWtRUyPuFMOCCJ5co1GA7e1Q",
+      "name": "2. CKD_ Nephrotic Syndrome_NCDIPN_2026.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Nephrology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/6. Renal Didactic and Protocols/New updated materials_NCDIPN_2026",
+      "link": "https://drive.google.com/file/d/1fnvzqzhIwWtRUyPuFMOCCJ5co1GA7e1Q/view?usp=sharing",
+      "size": 1753528,
+      "modifiedTime": "2026-11-19T16:46:09.688Z"
+    },
+    {
+      "id": "1M2cVfLYmexJtZWFPHJfiHySMqRPrGX5N",
+      "name": "CKD_ Chronic Kidney Disease_Overview_NCDIPN_2026.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Nephrology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/6. Renal Didactic and Protocols/New updated materials_NCDIPN_2026",
+      "link": "https://drive.google.com/file/d/1M2cVfLYmexJtZWFPHJfiHySMqRPrGX5N/view?usp=sharing",
+      "size": 3217127,
+      "modifiedTime": "2026-11-19T16:44:02.228Z"
+    },
+    {
+      "id": "1FvmSZl-l4pe4LBVc1ZKu94k54dQdnxu7",
       "name": "1. Echocardiography for Heart Failure_NCDIPN_2026.pptx",
       "type": "PPTX",
       "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
       "category": "Cardiology",
       "language": "English",
       "path": "3_Training/1_Training_Didactics_and_Protocols/1. Cardiovascular Didactic and Protocols/Training Modules Heart Failure/Updated training modules_2026",
-      "link": "https://drive.google.com/file/d/1ngtVBc3ke1pvgOgeHnCyqU2b8ShyEJZH/view?usp=sharing",
-      "size": 14216792,
-      "modifiedTime": "2026-11-12T09:00:38.395Z"
+      "link": "https://drive.google.com/file/d/1FvmSZl-l4pe4LBVc1ZKu94k54dQdnxu7/view?usp=sharing",
+      "size": 13961278,
+      "modifiedTime": "2026-11-19T16:38:21.064Z"
+    },
+    {
+      "id": "1k5YFaRwuWI_-FA9vEqyNsZ19uSkK1sXg",
+      "name": "PEN-Plus NOP Resource Estimator_NCDIPN_2026.xlsx",
+      "type": "XLSX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "category": "13_National Operational Planning",
+      "language": "English",
+      "path": "13_National Operational Planning/Costing Tool",
+      "link": "https://drive.google.com/file/d/1k5YFaRwuWI_-FA9vEqyNsZ19uSkK1sXg/view?usp=sharing",
+      "size": 119957,
+      "modifiedTime": "2026-11-19T10:52:12.114Z"
+    },
+    {
+      "id": "1X0MQMXXwpu1ETjhEtUrepUI3GDD003Gp",
+      "name": "Unit costs input for PEN-Plus NOP Resource Estimator Nov26.xlsx",
+      "type": "XLSX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "category": "13_National Operational Planning",
+      "language": "English",
+      "path": "13_National Operational Planning/Costing Tool",
+      "link": "https://drive.google.com/file/d/1X0MQMXXwpu1ETjhEtUrepUI3GDD003Gp/view?usp=sharing",
+      "size": 56280,
+      "modifiedTime": "2026-11-19T10:20:50.586Z"
+    },
+    {
+      "id": "1sv1dBEDECmn7pPBK4WRJwt3X4CDQYonq",
+      "name": "7. DKA and sick day_NCDIPN_2023",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Endocrinology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
+      "link": "https://drive.google.com/file/d/1sv1dBEDECmn7pPBK4WRJwt3X4CDQYonq/view?usp=sharing",
+      "size": 9989621,
+      "modifiedTime": "2026-11-19T07:04:56.412Z"
+    },
+    {
+      "id": "1wH4gmoUVXQOXM_hvqOhAsTJQO8idzcBA",
+      "name": "Quarterly Report Guidence and Instructions on using tallysheets_2024.pdf",
+      "type": "PDF",
+      "mimeType": "application/pdf",
+      "category": "10_DataSystems",
+      "language": "English",
+      "path": "10_DataSystems/Quarterly Reporting Guidance",
+      "link": "https://drive.google.com/file/d/1wH4gmoUVXQOXM_hvqOhAsTJQO8idzcBA/view?usp=sharing",
+      "size": 1335325,
+      "modifiedTime": "2026-11-18T17:26:50.162Z"
+    },
+    {
+      "id": "10WqP4MTbBQTCXDQ9KqnoquAtRUTtyvQQ",
+      "name": "3.UPDATED_Screening and Diagnosis_NCDIPN_2025.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Hematology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/8. Sickle Cell Didactic and Protocols/Training modules SCD",
+      "link": "https://drive.google.com/file/d/10WqP4MTbBQTCXDQ9KqnoquAtRUTtyvQQ/view?usp=sharing",
+      "size": 15763535,
+      "modifiedTime": "2026-11-16T18:13:05.923Z"
+    },
+    {
+      "id": "1Kp29hQVXRNo9Tk5bTn__ILftZ6kcmuHC",
+      "name": "4. Advanced RHA Module_PEN-Plus 2026.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Cardiology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/1. Cardiovascular Didactic and Protocols/Training Modules Heart Failure/Updated training modules_2026",
+      "link": "https://drive.google.com/file/d/1Kp29hQVXRNo9Tk5bTn__ILftZ6kcmuHC/view?usp=sharing",
+      "size": 7083828,
+      "modifiedTime": "2026-11-15T20:42:52.295Z"
     },
     {
       "id": "1ZrUjoEoXCssiZ2wZIh-x2Q6iSkbM8VAG",
@@ -135,18 +351,6 @@
       "link": "https://drive.google.com/file/d/1RqrW7O1OY9298McUyC-1oTID8Q--dVyr/view?usp=sharing",
       "size": 6292915,
       "modifiedTime": "2026-11-12T08:48:38.167Z"
-    },
-    {
-      "id": "1NviABLia5NT3gHdLOC7gTjbXaJ7YJEP_",
-      "name": "4. Advanced RHD Module_NCDIPC_2026.pptx",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Cardiology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/1. Cardiovascular Didactic and Protocols/Training Modules Heart Failure/Updated training modules_2026",
-      "link": "https://drive.google.com/file/d/1NviABLia5NT3gHdLOC7gTjbXaJ7YJEP_/view?usp=sharing",
-      "size": 5993680,
-      "modifiedTime": "2026-11-12T08:48:38.119Z"
     },
     {
       "id": "1Z_Axvw9KhzLkzLcBrDWj1YZJsIDAIB7D",
@@ -425,18 +629,6 @@
       "modifiedTime": "2026-10-16T11:53:23.220Z"
     },
     {
-      "id": "1k5YFaRwuWI_-FA9vEqyNsZ19uSkK1sXg",
-      "name": "PEN-Plus NOP Resource Estimator_2025.xlsx",
-      "type": "XLSX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "category": "13_National Operational Planning",
-      "language": "English",
-      "path": "13_National Operational Planning/Costing Tool",
-      "link": "https://drive.google.com/file/d/1k5YFaRwuWI_-FA9vEqyNsZ19uSkK1sXg/view?usp=sharing",
-      "size": 119957,
-      "modifiedTime": "2026-10-16T08:10:32.579Z"
-    },
-    {
       "id": "1yab7BqnrBka-0U4cqqszDiK8rcqzblpI",
       "name": "T1D Expert group: Mortality Reviews Oct 2026.mp4",
       "type": "MP4",
@@ -519,18 +711,6 @@
       "link": "https://drive.google.com/file/d/10CMckd5zbD-feQIHAec61Cbu52LDOUTi/view?usp=sharing",
       "size": 5314990,
       "modifiedTime": "2026-09-16T15:22:02.000Z"
-    },
-    {
-      "id": "10WqP4MTbBQTCXDQ9KqnoquAtRUTtyvQQ",
-      "name": "3.UPDATED_Screening and Diagnosis_NCDIPN_2025.pptx",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Hematology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/8. Sickle Cell Didactic and Protocols/Training modules SCD",
-      "link": "https://drive.google.com/file/d/10WqP4MTbBQTCXDQ9KqnoquAtRUTtyvQQ/view?usp=sharing",
-      "size": 15413533,
-      "modifiedTime": "2026-09-07T16:15:21.296Z"
     },
     {
       "id": "1girb_aKTZiCAyWZdliuVluZHpqTmhYsP",
@@ -1683,18 +1863,6 @@
       "link": "https://drive.google.com/file/d/1XzQXjc0565qqb71q4j12DeEwB0e9kKCU/view?usp=sharing",
       "size": 10088117,
       "modifiedTime": "2026-04-08T09:33:03.458Z"
-    },
-    {
-      "id": "1UF1NvRGiIhE26zzViJKmrPDIC0gn1PW-",
-      "name": "video1537505272.mp4",
-      "type": "MP4",
-      "mimeType": "video/mp4",
-      "category": "Training",
-      "language": "English",
-      "path": "15_PEN-Plus Technical Sessions/Training/Healthcare Provider Assessment Results",
-      "link": "https://drive.google.com/file/d/1UF1NvRGiIhE26zzViJKmrPDIC0gn1PW-/view?usp=sharing",
-      "size": 202258239,
-      "modifiedTime": "2026-04-07T14:30:28.000Z"
     },
     {
       "id": "1AhVvYLckzfkZCmZkRCqx3EL_BABceobm",
@@ -3461,18 +3629,6 @@
       "modifiedTime": "2025-10-01T19:10:49.915Z"
     },
     {
-      "id": "1sv1dBEDECmn7pPBK4WRJwt3X4CDQYonq",
-      "name": "7. DKA and sick day_NCDIPN_2023",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Endocrinology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
-      "link": "https://drive.google.com/file/d/1sv1dBEDECmn7pPBK4WRJwt3X4CDQYonq/view?usp=sharing",
-      "size": 9989621,
-      "modifiedTime": "2025-10-01T19:03:34.473Z"
-    },
-    {
       "id": "1bKQuejsOAgPl1RUZOSRQvbnlodKJ_jJ7",
       "name": "10. Use of insulin glargine in type 1 Diabetic patients_NCDIPN_2025.pptx",
       "type": "PPTX",
@@ -3947,7 +4103,7 @@
       "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
       "category": "Nephrology",
       "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/6. Renal Didactic and Protocols",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/6. Renal Didactic and Protocols/Old materials in Kidney diseases  ",
       "link": "https://drive.google.com/file/d/1X1GvOTOiSpB632Lmgtb0UmAWehS_44G4/view?usp=sharing",
       "size": 1383219,
       "modifiedTime": "2025-09-24T07:05:47.711Z"
@@ -3959,7 +4115,7 @@
       "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
       "category": "Nephrology",
       "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/6. Renal Didactic and Protocols",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/6. Renal Didactic and Protocols/Old materials in Kidney diseases  ",
       "link": "https://drive.google.com/file/d/1oXvwFNlJf2v3PGzApFDAW8VKD4SY2e8p/view?usp=sharing",
       "size": 1518800,
       "modifiedTime": "2025-09-24T07:05:38.214Z"
@@ -3971,7 +4127,7 @@
       "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
       "category": "Oncology",
       "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/5. Palliative Care Didactic and Protocols",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/5. Palliative Care Didactic and Protocols/Old Palliative Care materials",
       "link": "https://drive.google.com/file/d/1jHs6bv--Uj2Kk2fdppH0gTE2QYMu22AE/view?usp=sharing",
       "size": 3321612,
       "modifiedTime": "2025-09-24T07:05:25.773Z"
@@ -4047,18 +4203,6 @@
       "link": "https://drive.google.com/file/d/139fZTWvaJsE-2nHSKOpE65-29q3pJA-f/view?usp=sharing",
       "size": 955743,
       "modifiedTime": "2025-09-24T06:59:53.012Z"
-    },
-    {
-      "id": "1K97Gjsmh1fIPTUrEH_1eeKdkvH0y-ZQr",
-      "name": "3.Glucose monitoring and insulin adjustment_NCDIPN_2023.pptx",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Endocrinology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
-      "link": "https://drive.google.com/file/d/1K97Gjsmh1fIPTUrEH_1eeKdkvH0y-ZQr/view?usp=sharing",
-      "size": 17501604,
-      "modifiedTime": "2025-09-24T06:59:45.107Z"
     },
     {
       "id": "1QhCpZpUtDuky2wlWiIjuStH6-ng_b8Y8",
@@ -5999,22 +6143,10 @@
       "mimeType": "application/pdf",
       "category": "10_DataSystems",
       "language": "English",
-      "path": "10_DataSystems/Quarterly Reporting Guidance",
+      "path": "10_DataSystems/Quarterly Reporting Guidance/Old - To Delete",
       "link": "https://drive.google.com/file/d/1DNFjuoZoE0n4mkmEqKUDE3MWmCkGVEJ9/view?usp=sharing",
       "size": 10239,
       "modifiedTime": "2025-05-28T20:00:41.772Z"
-    },
-    {
-      "id": "1wH4gmoUVXQOXM_hvqOhAsTJQO8idzcBA",
-      "name": "Instructions on using tallysheets_2024.pdf",
-      "type": "PDF",
-      "mimeType": "application/pdf",
-      "category": "10_DataSystems",
-      "language": "English",
-      "path": "10_DataSystems/Quarterly Reporting Guidance",
-      "link": "https://drive.google.com/file/d/1wH4gmoUVXQOXM_hvqOhAsTJQO8idzcBA/view?usp=sharing",
-      "size": 1335325,
-      "modifiedTime": "2025-05-28T20:00:18.093Z"
     },
     {
       "id": "108ML4RpOdk5P5wTRtF5XF0mogADGJwSF",
@@ -6119,7 +6251,7 @@
       "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
       "category": "10_DataSystems",
       "language": "English",
-      "path": "10_DataSystems/Quarterly Reporting Guidance",
+      "path": "10_DataSystems/Quarterly Reporting Guidance/Old - To Delete",
       "link": "https://drive.google.com/file/d/1ocpLdll7YIVCFzm7O5o265XZfNrttX9I/view?usp=sharing",
       "size": 6770476,
       "modifiedTime": "2025-05-27T19:06:14.544Z"
@@ -6131,7 +6263,7 @@
       "mimeType": "application/vnd.oasis.opendocument.spreadsheet",
       "category": "10_DataSystems",
       "language": "English",
-      "path": "10_DataSystems/Quarterly Reporting Guidance",
+      "path": "10_DataSystems/Quarterly Reporting Guidance/Old - To Delete",
       "link": "https://drive.google.com/file/d/1ZEpE8WpnF-UilmnH8zpENwE0B67nJ2hO/view?usp=sharing",
       "size": 7646,
       "modifiedTime": "2025-05-27T19:06:08.474Z"
