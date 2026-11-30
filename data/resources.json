@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-23T17:00:09Z",
-  "totalResources": 694,
+  "generatedAt": "2026-11-30T17:58:22Z",
+  "totalResources": 696,
   "categories": [
     "10_DataSystems",
     "11_Evaluation: Facility Assessments and Chart Review Tools",
@@ -52,6 +52,78 @@
     "Swahili"
   ],
   "resources": [
+    {
+      "id": "1peglDqGPNcLmY9eFxzB88S4rJ1_6Fa6ykzXF9ADB6V0",
+      "name": "PEN-Plus Technical Materials: Table Of Contents_NCDIPN_2025",
+      "type": "Google Doc",
+      "mimeType": "application/vnd.google-apps.document",
+      "category": "General",
+      "language": "English",
+      "path": "",
+      "link": "https://drive.google.com/file/d/1peglDqGPNcLmY9eFxzB88S4rJ1_6Fa6ykzXF9ADB6V0/view",
+      "size": 18876,
+      "modifiedTime": "2026-11-30T17:33:24.107Z"
+    },
+    {
+      "id": "1X0MQMXXwpu1ETjhEtUrepUI3GDD003Gp",
+      "name": "Unit costs input for PEN-Plus NOP Resource Estimator_NCDIPN_2026.xlsx",
+      "type": "XLSX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "category": "13_National Operational Planning",
+      "language": "English",
+      "path": "13_National Operational Planning/Costing Tool",
+      "link": "https://drive.google.com/file/d/1X0MQMXXwpu1ETjhEtUrepUI3GDD003Gp/view?usp=sharing",
+      "size": 56280,
+      "modifiedTime": "2026-11-30T17:33:09.410Z"
+    },
+    {
+      "id": "1V6qVAXwX4DyPWgzktW21rWbsCfzu5ir9",
+      "name": "State Action Plan NCDs Chhattisgarh Example_Chaupal_2026.pdf",
+      "type": "PDF",
+      "mimeType": "application/pdf",
+      "category": "13_National Operational Planning",
+      "language": "English",
+      "path": "13_National Operational Planning/NOP Examples",
+      "link": "https://drive.google.com/file/d/1V6qVAXwX4DyPWgzktW21rWbsCfzu5ir9/view?usp=sharing",
+      "size": 2215391,
+      "modifiedTime": "2026-11-30T17:30:12.976Z"
+    },
+    {
+      "id": "139fZTWvaJsE-2nHSKOpE65-29q3pJA-f",
+      "name": "4. Management of Type 2 Diabetes_NCDIPN_ 2024.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Endocrinology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
+      "link": "https://drive.google.com/file/d/139fZTWvaJsE-2nHSKOpE65-29q3pJA-f/view?usp=sharing",
+      "size": 958356,
+      "modifiedTime": "2026-11-30T15:36:03.255Z"
+    },
+    {
+      "id": "1YkbyzUqaYIz0jiMOeteupOnc7ZczY3Xg",
+      "name": "New protocol on HU management_NCDIPN_2026.pdf",
+      "type": "PDF",
+      "mimeType": "application/pdf",
+      "category": "Hematology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/8. Sickle Cell Didactic and Protocols/Protocols SCD",
+      "link": "https://drive.google.com/file/d/1YkbyzUqaYIz0jiMOeteupOnc7ZczY3Xg/view?usp=sharing",
+      "size": 124168,
+      "modifiedTime": "2026-11-29T10:00:06.830Z"
+    },
+    {
+      "id": "1o1DwKI6pLbgBZEdNt1PWak7X1p81H0ak",
+      "name": "4. UPDATED_SCD_Hydroxyurea management_NCDIPN_ 2025.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Hematology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/8. Sickle Cell Didactic and Protocols/Training modules SCD",
+      "link": "https://drive.google.com/file/d/1o1DwKI6pLbgBZEdNt1PWak7X1p81H0ak/view?usp=sharing",
+      "size": 10209627,
+      "modifiedTime": "2026-11-29T09:57:35.354Z"
+    },
     {
       "id": "1UF1NvRGiIhE26zzViJKmrPDIC0gn1PW-",
       "name": "Healthcare Provider Assessment Results.mp4",
@@ -219,18 +291,6 @@
       "link": "https://drive.google.com/file/d/1k5YFaRwuWI_-FA9vEqyNsZ19uSkK1sXg/view?usp=sharing",
       "size": 119957,
       "modifiedTime": "2026-11-19T10:52:12.114Z"
-    },
-    {
-      "id": "1X0MQMXXwpu1ETjhEtUrepUI3GDD003Gp",
-      "name": "Unit costs input for PEN-Plus NOP Resource Estimator Nov26.xlsx",
-      "type": "XLSX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "category": "13_National Operational Planning",
-      "language": "English",
-      "path": "13_National Operational Planning/Costing Tool",
-      "link": "https://drive.google.com/file/d/1X0MQMXXwpu1ETjhEtUrepUI3GDD003Gp/view?usp=sharing",
-      "size": 56280,
-      "modifiedTime": "2026-11-19T10:20:50.586Z"
     },
     {
       "id": "1sv1dBEDECmn7pPBK4WRJwt3X4CDQYonq",
@@ -689,18 +749,6 @@
       "modifiedTime": "2026-09-28T15:39:08.622Z"
     },
     {
-      "id": "1peglDqGPNcLmY9eFxzB88S4rJ1_6Fa6ykzXF9ADB6V0",
-      "name": "PEN-Plus Technical Materials: Table Of Contents_NCDIPN_2025",
-      "type": "Google Doc",
-      "mimeType": "application/vnd.google-apps.document",
-      "category": "General",
-      "language": "English",
-      "path": "",
-      "link": "https://drive.google.com/file/d/1peglDqGPNcLmY9eFxzB88S4rJ1_6Fa6ykzXF9ADB6V0/view",
-      "size": 18876,
-      "modifiedTime": "2026-09-16T17:42:20.313Z"
-    },
-    {
       "id": "10CMckd5zbD-feQIHAec61Cbu52LDOUTi",
       "name": "12. Pregnancy in Diabetes_NCDIPN_2026.pptx",
       "type": "PPTX",
@@ -1155,18 +1203,6 @@
       "link": "https://drive.google.com/file/d/1jpQpUWX4U6-mdHzCkWbpVvXlTjNXSYDr/view?usp=sharing",
       "size": 16492591,
       "modifiedTime": "2026-06-19T15:39:05.734Z"
-    },
-    {
-      "id": "1o1DwKI6pLbgBZEdNt1PWak7X1p81H0ak",
-      "name": "4. UPDATED_SCD_Hydroxyurea management_NCDIPN_ 2025.pptx",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Hematology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/8. Sickle Cell Didactic and Protocols/Training modules SCD",
-      "link": "https://drive.google.com/file/d/1o1DwKI6pLbgBZEdNt1PWak7X1p81H0ak/view?usp=sharing",
-      "size": 10209626,
-      "modifiedTime": "2026-06-19T13:48:28.468Z"
     },
     {
       "id": "1HY09-qNnpq5sn0SBd32pDUBcq-jCdj0x",
@@ -4191,18 +4227,6 @@
       "link": "https://drive.google.com/file/d/114B2vU6EcTBDQvFwqWXazyObW5o7-tu-/view?usp=sharing",
       "size": 28324209,
       "modifiedTime": "2025-09-24T07:00:06.704Z"
-    },
-    {
-      "id": "139fZTWvaJsE-2nHSKOpE65-29q3pJA-f",
-      "name": "4. Management of Type 2 Diabetes_NCDIPN_ 2024.pptx",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Endocrinology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
-      "link": "https://drive.google.com/file/d/139fZTWvaJsE-2nHSKOpE65-29q3pJA-f/view?usp=sharing",
-      "size": 955743,
-      "modifiedTime": "2025-09-24T06:59:53.012Z"
     },
     {
       "id": "1QhCpZpUtDuky2wlWiIjuStH6-ng_b8Y8",
