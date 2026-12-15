@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T18:02:53Z",
-  "totalResources": 696,
+  "generatedAt": "2026-12-15T00:05:07Z",
+  "totalResources": 699,
   "categories": [
     "10_DataSystems",
     "11_Evaluation: Facility Assessments and Chart Review Tools",
@@ -53,8 +53,152 @@
   ],
   "resources": [
     {
+      "id": "1wi9J4nCMw8sQ-AlTffgyYumIZWFn3rNH",
+      "name": "NEW_Hydroxyurea Treatment Protocol for SCD_NCDIPN_ 2025.pdf",
+      "type": "PDF",
+      "mimeType": "application/pdf",
+      "category": "Hematology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/8. Sickle Cell Didactic and Protocols/Protocols SCD",
+      "link": "https://drive.google.com/file/d/1wi9J4nCMw8sQ-AlTffgyYumIZWFn3rNH/view?usp=sharing",
+      "size": 726617,
+      "modifiedTime": "2026-12-13T13:33:38.113Z"
+    },
+    {
+      "id": "1FrpAIu9PYGQeMRcejKQ3kWVDpOnByw_6",
+      "name": "SCD Preventive Therapy  Protocol_NCDIPN_2024.pdf",
+      "type": "PDF",
+      "mimeType": "application/pdf",
+      "category": "Hematology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/8. Sickle Cell Didactic and Protocols/Protocols SCD",
+      "link": "https://drive.google.com/file/d/1FrpAIu9PYGQeMRcejKQ3kWVDpOnByw_6/view?usp=sharing",
+      "size": 171494,
+      "modifiedTime": "2026-12-13T13:29:47.771Z"
+    },
+    {
+      "id": "1MD9Lnfm0LszzRXCHgcil1cA0dZT8dMfK",
+      "name": "Teacher's Materials for Master Trainer's Training_NCDIPN_2026.docx",
+      "type": "DOCX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "category": "Training",
+      "language": "English",
+      "path": "3_Training/5_Master Trainers Training ",
+      "link": "https://drive.google.com/file/d/1MD9Lnfm0LszzRXCHgcil1cA0dZT8dMfK/view?usp=sharing",
+      "size": 409125,
+      "modifiedTime": "2026-12-10T02:59:11.972Z"
+    },
+    {
+      "id": "1Yu-lTkFGHNcby_VlD1jG1uWL0dcTJONj",
+      "name": "Diagnosis of SCD_NCDIPN_2026.pdf",
+      "type": "PDF",
+      "mimeType": "application/pdf",
+      "category": "Hematology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/8. Sickle Cell Didactic and Protocols/Protocols SCD",
+      "link": "https://drive.google.com/file/d/1Yu-lTkFGHNcby_VlD1jG1uWL0dcTJONj/view?usp=sharing",
+      "size": 387503,
+      "modifiedTime": "2026-12-09T17:16:48.764Z"
+    },
+    {
+      "id": "1EPoyNifSObHa7dZwa5etHOqgZ0DSNLWS",
+      "name": "11. Nutrition, Physical Activity and Food Insecurity_NCDIPN_2024.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Endocrinology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
+      "link": "https://drive.google.com/file/d/1EPoyNifSObHa7dZwa5etHOqgZ0DSNLWS/view?usp=sharing",
+      "size": 5576222,
+      "modifiedTime": "2026-12-08T12:55:50.711Z"
+    },
+    {
+      "id": "1H8_g_X5If7kjwHcDRaMQFblIwTCNWFje",
+      "name": "10. Introduction to Diabetes Patient Education_NCDIPN_2024.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Endocrinology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
+      "link": "https://drive.google.com/file/d/1H8_g_X5If7kjwHcDRaMQFblIwTCNWFje/view?usp=sharing",
+      "size": 3478107,
+      "modifiedTime": "2026-12-08T12:55:43.762Z"
+    },
+    {
+      "id": "1sv1dBEDECmn7pPBK4WRJwt3X4CDQYonq",
+      "name": "9. DKA and sick day_NCDIPN_2023",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Endocrinology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
+      "link": "https://drive.google.com/file/d/1sv1dBEDECmn7pPBK4WRJwt3X4CDQYonq/view?usp=sharing",
+      "size": 9989621,
+      "modifiedTime": "2026-12-08T12:55:29.927Z"
+    },
+    {
+      "id": "114B2vU6EcTBDQvFwqWXazyObW5o7-tu-",
+      "name": "8. Diabetes and Foot Health_NCDIPN_2024.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Endocrinology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
+      "link": "https://drive.google.com/file/d/114B2vU6EcTBDQvFwqWXazyObW5o7-tu-/view?usp=sharing",
+      "size": 28324209,
+      "modifiedTime": "2026-12-08T12:55:22.503Z"
+    },
+    {
+      "id": "1wblAnu5xjBpXvtP9HR2EhsNyeXFJrGe0",
+      "name": "7. Diabetes Complications _NCDIPN_2025.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Endocrinology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
+      "link": "https://drive.google.com/file/d/1wblAnu5xjBpXvtP9HR2EhsNyeXFJrGe0/view?usp=sharing",
+      "size": 12250713,
+      "modifiedTime": "2026-12-08T12:55:12.216Z"
+    },
+    {
+      "id": "139fZTWvaJsE-2nHSKOpE65-29q3pJA-f",
+      "name": "6. Management of Type 2 Diabetes_NCDIPN_ 2024.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Endocrinology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
+      "link": "https://drive.google.com/file/d/139fZTWvaJsE-2nHSKOpE65-29q3pJA-f/view?usp=sharing",
+      "size": 958356,
+      "modifiedTime": "2026-12-08T12:55:00.788Z"
+    },
+    {
+      "id": "1moaug8rqOx74iH0KI1SiKmv4Tw5BpwwW",
+      "name": "5. Correction Insulin Scales_ NCDIPN_2025.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Endocrinology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
+      "link": "https://drive.google.com/file/d/1moaug8rqOx74iH0KI1SiKmv4Tw5BpwwW/view?usp=sharing",
+      "size": 791063,
+      "modifiedTime": "2026-12-08T12:54:51.787Z"
+    },
+    {
+      "id": "1bKQuejsOAgPl1RUZOSRQvbnlodKJ_jJ7",
+      "name": "4. Use of insulin glargine in type 1 Diabetic patients_NCDIPN_2025.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.ms-powerpoint.presentation.macroenabled.12",
+      "category": "Endocrinology",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
+      "link": "https://drive.google.com/file/d/1bKQuejsOAgPl1RUZOSRQvbnlodKJ_jJ7/view?usp=sharing",
+      "size": 430725,
+      "modifiedTime": "2026-12-08T12:54:42.725Z"
+    },
+    {
       "id": "1K97Gjsmh1fIPTUrEH_1eeKdkvH0y-ZQr",
-      "name": "3.Glucose monitoring and insulin adjustment_NCDIPN_2023.pptx",
+      "name": "3. Glucose monitoring and insulin adjustment_NCDIPN_2023.pptx",
       "type": "PPTX",
       "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
       "category": "Endocrinology",
@@ -62,7 +206,79 @@
       "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
       "link": "https://drive.google.com/file/d/1K97Gjsmh1fIPTUrEH_1eeKdkvH0y-ZQr/view?usp=sharing",
       "size": 17860958,
-      "modifiedTime": "2026-12-07T12:20:56.314Z"
+      "modifiedTime": "2026-12-08T12:54:30.088Z"
+    },
+    {
+      "id": "1tLiLOsE0eR9yPZV1TAJ3kbyd2PLHsAmG",
+      "name": "PEN-Plus Chest X-Ray_NCDIPN_2025",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Training",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/10. Image Chest X-Ray and USS modules",
+      "link": "https://drive.google.com/file/d/1tLiLOsE0eR9yPZV1TAJ3kbyd2PLHsAmG/view?usp=sharing",
+      "size": 2730168,
+      "modifiedTime": "2026-12-08T10:24:02.566Z"
+    },
+    {
+      "id": "1RiEvPFyHLohq7EvJe8slVPaVvU0eCaGv",
+      "name": "PEN-Plus Abdominal US_NCDIPN_2025",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Training",
+      "language": "English",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/10. Image Chest X-Ray and USS modules",
+      "link": "https://drive.google.com/file/d/1RiEvPFyHLohq7EvJe8slVPaVvU0eCaGv/view?usp=sharing",
+      "size": 34508337,
+      "modifiedTime": "2026-12-08T10:23:47.894Z"
+    },
+    {
+      "id": "1lRqW_xMwDg3pnAu6tpxRD0W5E-iMDxgz",
+      "name": "Full handbook for Master Trainers Training_NCDIPN_2026.docx",
+      "type": "DOCX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "category": "Training",
+      "language": "English",
+      "path": "3_Training/5_Master Trainers Training ",
+      "link": "https://drive.google.com/file/d/1lRqW_xMwDg3pnAu6tpxRD0W5E-iMDxgz/view?usp=sharing",
+      "size": 970671,
+      "modifiedTime": "2026-12-08T08:04:06.446Z"
+    },
+    {
+      "id": "11xQdqi9Ixw6yCJDjW8QQ4bUZaxDn_XBt",
+      "name": "Module 7_Competency based curriculum_ Master Trainers Training_NCDIPN_2025.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Training",
+      "language": "English",
+      "path": "3_Training/5_Master Trainers Training /PACKAGE 1 (8 day training program)",
+      "link": "https://drive.google.com/file/d/11xQdqi9Ixw6yCJDjW8QQ4bUZaxDn_XBt/view?usp=sharing",
+      "size": 1758559,
+      "modifiedTime": "2026-12-08T07:12:57.677Z"
+    },
+    {
+      "id": "1x1tVXk7L9zFbKjHxwgOHjAasuJcjCiCc",
+      "name": "Module  1_Master Trainers Training_Reflection on learning and barriers to learn_NCDIPN_2025 - 8 days.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Training",
+      "language": "English",
+      "path": "3_Training/5_Master Trainers Training /PACKAGE 1 (8 day training program)",
+      "link": "https://drive.google.com/file/d/1x1tVXk7L9zFbKjHxwgOHjAasuJcjCiCc/view?usp=sharing",
+      "size": 6038785,
+      "modifiedTime": "2026-12-08T07:04:21.026Z"
+    },
+    {
+      "id": "1m1Bph4fftxvwrX9LXSJ4oWe_ViECQl5g",
+      "name": "Module 5_Mentorship_Feed-back together_Master Trainers Training_NCDIPN_2025.pptx",
+      "type": "PPTX",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "category": "Training",
+      "language": "English",
+      "path": "3_Training/5_Master Trainers Training /PACKAGE 1 (8 day training program)",
+      "link": "https://drive.google.com/file/d/1m1Bph4fftxvwrX9LXSJ4oWe_ViECQl5g/view?usp=sharing",
+      "size": 8741361,
+      "modifiedTime": "2026-12-08T07:02:13.826Z"
     },
     {
       "id": "14yLaa0uZhHLfZa7QrgG3Fc55hA3lCm3J",
@@ -111,30 +327,6 @@
       "link": "https://drive.google.com/file/d/1V6qVAXwX4DyPWgzktW21rWbsCfzu5ir9/view?usp=sharing",
       "size": 2215391,
       "modifiedTime": "2026-11-30T17:30:12.976Z"
-    },
-    {
-      "id": "139fZTWvaJsE-2nHSKOpE65-29q3pJA-f",
-      "name": "4. Management of Type 2 Diabetes_NCDIPN_ 2024.pptx",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Endocrinology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
-      "link": "https://drive.google.com/file/d/139fZTWvaJsE-2nHSKOpE65-29q3pJA-f/view?usp=sharing",
-      "size": 958356,
-      "modifiedTime": "2026-11-30T15:36:03.255Z"
-    },
-    {
-      "id": "1YkbyzUqaYIz0jiMOeteupOnc7ZczY3Xg",
-      "name": "New protocol on HU management_NCDIPN_2026.pdf",
-      "type": "PDF",
-      "mimeType": "application/pdf",
-      "category": "Hematology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/8. Sickle Cell Didactic and Protocols/Protocols SCD",
-      "link": "https://drive.google.com/file/d/1YkbyzUqaYIz0jiMOeteupOnc7ZczY3Xg/view?usp=sharing",
-      "size": 124168,
-      "modifiedTime": "2026-11-29T10:00:06.830Z"
     },
     {
       "id": "1o1DwKI6pLbgBZEdNt1PWak7X1p81H0ak",
@@ -303,18 +495,6 @@
       "link": "https://drive.google.com/file/d/1k5YFaRwuWI_-FA9vEqyNsZ19uSkK1sXg/view?usp=sharing",
       "size": 119957,
       "modifiedTime": "2026-11-19T10:52:12.114Z"
-    },
-    {
-      "id": "1sv1dBEDECmn7pPBK4WRJwt3X4CDQYonq",
-      "name": "7. DKA and sick day_NCDIPN_2023",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Endocrinology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
-      "link": "https://drive.google.com/file/d/1sv1dBEDECmn7pPBK4WRJwt3X4CDQYonq/view?usp=sharing",
-      "size": 9989621,
-      "modifiedTime": "2026-11-19T07:04:56.412Z"
     },
     {
       "id": "1wH4gmoUVXQOXM_hvqOhAsTJQO8idzcBA",
@@ -593,42 +773,6 @@
       "modifiedTime": "2026-10-27T12:50:08.767Z"
     },
     {
-      "id": "11xQdqi9Ixw6yCJDjW8QQ4bUZaxDn_XBt",
-      "name": "Module 7_Competency based curriculum_ Master Trainers Training_NCDIPN_2025.pptx",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Training",
-      "language": "English",
-      "path": "3_Training/5_Master Trainers Training /PACKAGE 1 (8 day training program)",
-      "link": "https://drive.google.com/file/d/11xQdqi9Ixw6yCJDjW8QQ4bUZaxDn_XBt/view?usp=sharing",
-      "size": 1734274,
-      "modifiedTime": "2026-10-27T12:49:55.688Z"
-    },
-    {
-      "id": "1x1tVXk7L9zFbKjHxwgOHjAasuJcjCiCc",
-      "name": "Module  1_Master Trainers Training_Reflection on learning and barriers to learn_NCDIPN_2025 - 8 days.pptx",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Training",
-      "language": "English",
-      "path": "3_Training/5_Master Trainers Training /PACKAGE 1 (8 day training program)",
-      "link": "https://drive.google.com/file/d/1x1tVXk7L9zFbKjHxwgOHjAasuJcjCiCc/view?usp=sharing",
-      "size": 5931969,
-      "modifiedTime": "2026-10-27T12:49:19.783Z"
-    },
-    {
-      "id": "1m1Bph4fftxvwrX9LXSJ4oWe_ViECQl5g",
-      "name": "Module 5_Mentorship_Feed-back together_Master Trainers Training_NCDIPN_2025.pptx",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Training",
-      "language": "English",
-      "path": "3_Training/5_Master Trainers Training /PACKAGE 1 (8 day training program)",
-      "link": "https://drive.google.com/file/d/1m1Bph4fftxvwrX9LXSJ4oWe_ViECQl5g/view?usp=sharing",
-      "size": 8680947,
-      "modifiedTime": "2026-10-27T12:47:45.241Z"
-    },
-    {
       "id": "1-K7JrtvoZplpmUF2-qTkTkJha4MHCAya",
       "name": "Module 4_Master Trainers Training. Teaching delivery methods_NCDIPN_2025.pptx",
       "type": "PPTX",
@@ -663,30 +807,6 @@
       "link": "https://drive.google.com/file/d/1Af-BI94gYw1GhuXT__vNdHq_-oyMy84g/view?usp=sharing",
       "size": 5650848,
       "modifiedTime": "2026-10-27T12:34:05.487Z"
-    },
-    {
-      "id": "1lRqW_xMwDg3pnAu6tpxRD0W5E-iMDxgz",
-      "name": "Full handbook for Master Trainers Training_NCDIPN_2026.docx",
-      "type": "DOCX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-      "category": "Training",
-      "language": "English",
-      "path": "3_Training/5_Master Trainers Training ",
-      "link": "https://drive.google.com/file/d/1lRqW_xMwDg3pnAu6tpxRD0W5E-iMDxgz/view?usp=sharing",
-      "size": 133199,
-      "modifiedTime": "2026-10-23T12:51:15.306Z"
-    },
-    {
-      "id": "1MD9Lnfm0LszzRXCHgcil1cA0dZT8dMfK",
-      "name": "Teacher's Materials for Master Trainer's Training_NCDIPN_2026.docx",
-      "type": "DOCX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-      "category": "Training",
-      "language": "English",
-      "path": "3_Training/5_Master Trainers Training ",
-      "link": "https://drive.google.com/file/d/1MD9Lnfm0LszzRXCHgcil1cA0dZT8dMfK/view?usp=sharing",
-      "size": 120259,
-      "modifiedTime": "2026-10-23T12:51:06.702Z"
     },
     {
       "id": "1m50IdIAjmWpgphwQROMm8f7e4uja58gp",
@@ -2279,7 +2399,7 @@
       "mimeType": "application/pdf",
       "category": "Hematology",
       "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/8. Sickle Cell Didactic and Protocols/FAQs",
+      "path": "3_Training/1_Training_Didactics_and_Protocols/8. Sickle Cell Didactic and Protocols/Protocols SCD",
       "link": "https://drive.google.com/file/d/1zZuZRSDp0kim2l7asNVPwiZxlvKcttQ8/view?usp=sharing",
       "size": 230000,
       "modifiedTime": "2026-03-05T16:01:23.184Z"
@@ -3533,18 +3653,6 @@
       "modifiedTime": "2025-10-02T12:24:49.000Z"
     },
     {
-      "id": "1FrpAIu9PYGQeMRcejKQ3kWVDpOnByw_6",
-      "name": "SCD Prevention Protocol_NCDIPN_2024.pdf",
-      "type": "PDF",
-      "mimeType": "application/pdf",
-      "category": "Hematology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/8. Sickle Cell Didactic and Protocols/Protocols SCD",
-      "link": "https://drive.google.com/file/d/1FrpAIu9PYGQeMRcejKQ3kWVDpOnByw_6/view?usp=sharing",
-      "size": 171494,
-      "modifiedTime": "2025-10-02T12:24:49.000Z"
-    },
-    {
       "id": "1JERgkuze73eCwC48BYA9imjzDGBZniTu",
       "name": "Correction Scales Based on TDD (mmol/L)_NCDIPN_2024.pdf",
       "type": "PDF",
@@ -3639,54 +3747,6 @@
       "link": "https://drive.google.com/file/d/1z_zWC66bf4G0QsrLTjDMRfVY1OOefkDa/view?usp=sharing",
       "size": 3005797,
       "modifiedTime": "2025-10-02T11:34:21.937Z"
-    },
-    {
-      "id": "1wblAnu5xjBpXvtP9HR2EhsNyeXFJrGe0",
-      "name": "5. Diabetes Complications _NCDIPN_2025.pptx",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Endocrinology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
-      "link": "https://drive.google.com/file/d/1wblAnu5xjBpXvtP9HR2EhsNyeXFJrGe0/view?usp=sharing",
-      "size": 12250713,
-      "modifiedTime": "2025-10-02T10:49:43.640Z"
-    },
-    {
-      "id": "1EPoyNifSObHa7dZwa5etHOqgZ0DSNLWS",
-      "name": "8. Nutrition, Physical Activity and Food Insecurity_NCDIPN_2024.pptx",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Endocrinology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
-      "link": "https://drive.google.com/file/d/1EPoyNifSObHa7dZwa5etHOqgZ0DSNLWS/view?usp=sharing",
-      "size": 5576222,
-      "modifiedTime": "2025-10-01T19:10:49.915Z"
-    },
-    {
-      "id": "1bKQuejsOAgPl1RUZOSRQvbnlodKJ_jJ7",
-      "name": "10. Use of insulin glargine in type 1 Diabetic patients_NCDIPN_2025.pptx",
-      "type": "PPTX",
-      "mimeType": "application/vnd.ms-powerpoint.presentation.macroenabled.12",
-      "category": "Endocrinology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
-      "link": "https://drive.google.com/file/d/1bKQuejsOAgPl1RUZOSRQvbnlodKJ_jJ7/view?usp=sharing",
-      "size": 430725,
-      "modifiedTime": "2025-10-01T18:39:49.217Z"
-    },
-    {
-      "id": "1H8_g_X5If7kjwHcDRaMQFblIwTCNWFje",
-      "name": "9. Introduction to Diabetes Patient Education_NCDIPN_2024.pptx",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Endocrinology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
-      "link": "https://drive.google.com/file/d/1H8_g_X5If7kjwHcDRaMQFblIwTCNWFje/view?usp=sharing",
-      "size": 3478107,
-      "modifiedTime": "2025-10-01T18:36:07.207Z"
     },
     {
       "id": "1PhgZ20h26wbydne9d7JZw8W3TtUMRrfv",
@@ -4203,30 +4263,6 @@
       "link": "https://drive.google.com/file/d/1gL3hCeseoPXB4Oi-XYH31Yk37d2eAkjQ/view?usp=sharing",
       "size": 4877980,
       "modifiedTime": "2025-09-24T07:04:46.569Z"
-    },
-    {
-      "id": "1moaug8rqOx74iH0KI1SiKmv4Tw5BpwwW",
-      "name": "11. Correction Insulin Scales_ NCDIPN_2025.pptx",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Endocrinology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
-      "link": "https://drive.google.com/file/d/1moaug8rqOx74iH0KI1SiKmv4Tw5BpwwW/view?usp=sharing",
-      "size": 791063,
-      "modifiedTime": "2025-09-24T07:01:14.945Z"
-    },
-    {
-      "id": "114B2vU6EcTBDQvFwqWXazyObW5o7-tu-",
-      "name": "6. Diabetes and Foot Health_NCDIPN_2024.pptx",
-      "type": "PPTX",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "category": "Endocrinology",
-      "language": "English",
-      "path": "3_Training/1_Training_Didactics_and_Protocols/2. Diabetes Didactic and Protocols/T1D Training modules",
-      "link": "https://drive.google.com/file/d/114B2vU6EcTBDQvFwqWXazyObW5o7-tu-/view?usp=sharing",
-      "size": 28324209,
-      "modifiedTime": "2025-09-24T07:00:06.704Z"
     },
     {
       "id": "1QhCpZpUtDuky2wlWiIjuStH6-ng_b8Y8",
